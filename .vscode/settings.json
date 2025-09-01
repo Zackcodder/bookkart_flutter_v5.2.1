@@ -1,0 +1,8 @@
+{
+    "yaml.schemaStore.enable": false,
+    "flutterTools.displayGetxContextMenu": false,
+    "flutterTools.displayMobxContextMenu": true,
+    "flutterTools.displayRiverpodContextMenu": false,
+    "flutterTools.displayModularContextMenu": true,
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
